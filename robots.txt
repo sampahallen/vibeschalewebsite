@@ -1,0 +1,6 @@
+# https://www.robotstxt.org/
+User-agent: *
+Allow: /
+
+# Optional: Tell Google where your sitemap is
+Sitemap: https://vibeschale.com/sitemap.xml
